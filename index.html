@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Pinko 隐私政策</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --surface: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --subtle: #86868b;
+      --line: #d2d2d7;
+      --soft-line: #e8e8ed;
+      --accent: #3a96f3;
+      --accent-pressed: #1677d2;
+      --radius: 8px;
+      --content-width: 980px;
+      --article-width: 680px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      letter-spacing: 0;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--accent-pressed);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      background: rgba(245, 245, 247, 0.82);
+      backdrop-filter: saturate(180%) blur(18px);
+      -webkit-backdrop-filter: saturate(180%) blur(18px);
+    }
+
+    .site-header__inner {
+      width: min(100% - 44px, var(--content-width));
+      height: 52px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--text);
+      font-weight: 650;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .brand svg {
+      display: block;
+      width: 24px;
+      height: 24px;
+    }
+
+    .site-header__label {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    main {
+      width: min(100% - 44px, var(--content-width));
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 82px 0 44px;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: 19px;
+      font-weight: 650;
+      line-height: 1.35;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-size: clamp(42px, 7vw, 72px);
+      line-height: 1.04;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .hero__summary {
+      max-width: 720px;
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: 21px;
+      line-height: 1.48;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+      min-height: 32px;
+      padding: 5px 12px;
+      border: 1px solid var(--soft-line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin: 0 0 54px;
+    }
+
+    .principle {
+      min-height: 148px;
+      padding: 22px 22px 20px;
+      border: 1px solid var(--soft-line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .principle h2 {
+      margin: 0 0 9px;
+      font-size: 21px;
+      line-height: 1.25;
+      font-weight: 650;
+      letter-spacing: 0;
+    }
+
+    .principle p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .content-layout {
+      display: grid;
+      grid-template-columns: 210px minmax(0, var(--article-width));
+      align-items: start;
+      gap: 70px;
+      padding: 12px 0 92px;
+    }
+
+    .toc {
+      position: sticky;
+      top: 84px;
+      padding-top: 2px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .toc__title {
+      margin: 0 0 12px;
+      color: var(--text);
+      font-weight: 650;
+    }
+
+    .toc a {
+      display: block;
+      padding: 8px 0;
+      color: var(--muted);
+    }
+
+    .toc a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .policy {
+      padding: 2px 0 0;
+    }
+
+    section {
+      padding: 36px 0;
+      border-top: 1px solid var(--line);
+      scroll-margin-top: 78px;
+    }
+
+    section:first-of-type {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      color: var(--text);
+      font-size: 28px;
+      line-height: 1.18;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 16px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 1.2em;
+    }
+
+    li {
+      margin: 8px 0;
+      padding-left: 0.1em;
+    }
+
+    .contact-box {
+      display: grid;
+      gap: 8px;
+      margin-top: 18px;
+      padding: 18px;
+      border: 1px solid var(--soft-line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--line);
+      color: var(--subtle);
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .site-footer__inner {
+      width: min(100% - 44px, var(--content-width));
+      margin: 0 auto;
+      padding: 24px 0 34px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    @media (max-width: 820px) {
+      .site-header__inner,
+      main,
+      .site-footer__inner {
+        width: min(100% - 36px, var(--content-width));
+      }
+
+      .hero {
+        padding: 58px 0 34px;
+      }
+
+      .hero__summary {
+        font-size: 19px;
+      }
+
+      .principles {
+        grid-template-columns: 1fr;
+        margin-bottom: 36px;
+      }
+
+      .principle {
+        min-height: auto;
+      }
+
+      .content-layout {
+        display: block;
+        padding-bottom: 70px;
+      }
+
+      .toc {
+        position: static;
+        margin: 0 0 34px;
+        padding: 16px 0 18px;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .toc nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 18px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      body {
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      .site-header__label {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 46px;
+      }
+
+      h1 {
+        font-size: 42px;
+      }
+
+      h2 {
+        font-size: 25px;
+      }
+
+      .hero__summary {
+        font-size: 18px;
+      }
+
+      .toc nav {
+        grid-template-columns: 1fr;
+      }
+
+      .site-footer__inner {
+        display: block;
+      }
+    }
+
+    @media print {
+      :root {
+        --bg: #ffffff;
+      }
+
+      .site-header,
+      .toc,
+      .principles {
+        display: none;
+      }
+
+      main,
+      .site-footer__inner {
+        width: 100%;
+      }
+
+      .hero,
+      .content-layout,
+      section {
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Pinko 首页">
+        <svg aria-hidden="true" viewBox="0 0 32 32" fill="none">
+          <path d="M2.3 28.7 8.2 16.6a2.9 2.9 0 0 0-.6-3.3L4.5 10.4c-.5-.4-.2-1.2.4-1.3l5-.8a3 3 0 0 0 2.1-1.5l2.2-4.4c.3-.6 1.1-.6 1.4 0l2.1 4.3a3 3 0 0 0 2.2 1.6l4.9.7c.7.1.9.9.4 1.4l-3.6 3.3a3 3 0 0 0-.9 2.6l.9 5c.1.7-.6 1.2-1.2.8l-3.9-2.2a3 3 0 0 0-3.4.4L3.5 29.8c-.7.6-1.6-.3-1.2-1.1Z" fill="currentColor"/>
+        </svg>
+        <span>Pinko</span>
+      </a>
+      <span class="site-header__label">隐私政策</span>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>隐私政策</h1>
+      <p class="hero__summary">Pinko 尽量让你的照片和整理信息留在你的设备上；如你使用 iCloud 同步，数据会通过你自己的 Apple ID 在你的设备之间同步。</p>
+      <div class="meta" aria-label="政策信息">
+        <span>生效日期：2026年7月19日</span>
+        <span>开发者：Huiru Jiang（江惠茹）</span>
+        <span>联系方式：rulalar0703@gmail.com</span>
+      </div>
+    </div>
+
+    <div class="principles" aria-label="隐私承诺">
+      <article class="principle">
+        <h2>本地优先</h2>
+        <p>照片和整理信息默认保存在你的设备上，只有你选择或分享给 Pinko 的项目会被处理。</p>
+      </article>
+      <article class="principle">
+        <h2>不做追踪</h2>
+        <p>不接入第三方广告 SDK，不进行跨 App 或跨网站追踪，也不会出售个人信息。</p>
+      </article>
+      <article class="principle">
+        <h2>你的 iCloud</h2>
+        <p>iCloud 同步用于同一 Apple ID 下的设备同步，不经过开发者自建服务器。</p>
+      </article>
+    </div>
+
+    <div class="content-layout">
+      <aside class="toc" aria-label="页面目录">
+        <p class="toc__title">目录</p>
+        <nav>
+          <a href="#overview">概述</a>
+          <a href="#data">处理的信息</a>
+          <a href="#photos">照片与权限</a>
+          <a href="#location">日期与地点</a>
+          <a href="#icloud">iCloud 同步</a>
+          <a href="#feedback">反馈与联系</a>
+          <a href="#retention">保存与删除</a>
+          <a href="#sharing">第三方服务</a>
+          <a href="#children">儿童隐私</a>
+          <a href="#updates">政策更新</a>
+          <a href="#contact">联系我们</a>
+        </nav>
+      </aside>
+
+      <article class="policy">
+        <section id="overview">
+          <h2>1. 概述</h2>
+          <p>Pinko 是一个用于整理、保存和查看照片的 App。我们尽量让你的照片和整理信息留在你的设备上；如你开启或使用 iCloud 同步功能，相关数据会通过你自己的 Apple ID 和 iCloud 在你的设备之间同步。</p>
+          <p>我们不会出售你的个人信息，不接入第三方广告 SDK，不进行跨 App 或跨网站追踪，也不会把你的照片上传到开发者自建服务器或第三方服务器。</p>
+        </section>
+
+        <section id="data">
+          <h2>2. Pinko 会处理哪些信息</h2>
+          <p>为了提供照片整理功能，Pinko 可能会在你的设备本地处理以下信息：</p>
+          <ul>
+            <li>你主动选择导入或分享给 Pinko 的照片、视频资源，以及 Live Photo 所需的配对视频资源。</li>
+            <li>文件夹名称、文件夹图标、照片排序、照片标注、你手动编辑的日期和地点文本。</li>
+            <li>照片文件中自带的拍摄时间、设备写入的 EXIF 信息，以及照片文件里可能包含的 GPS 位置信息。</li>
+            <li>App 偏好设置，例如主题颜色、照片白边开关、网格列数、新手引导完成状态等。</li>
+          </ul>
+          <p>Pinko 不会主动读取你的整本相册。只有当你在系统照片选择器中选择照片，或从系统分享面板把照片分享给 Pinko 时，App 才会处理这些被你选择的项目。</p>
+        </section>
+
+        <section id="photos">
+          <h2>3. 照片、Live Photo 和相册权限</h2>
+          <p>Pinko 使用系统照片能力导入你选择的照片，并在可能的情况下保留 Live Photo 的静态照片和配对视频，以便在 App 内播放和保存回系统相册。</p>
+          <p>当你使用“保存到相册”功能时，Pinko 会请求写入相册所需的权限，仅用于把你指定的照片保存回系统相册。</p>
+        </section>
+
+        <section id="location">
+          <h2>4. 日期、地点和地理信息</h2>
+          <p>Pinko 会读取照片文件自带的拍摄时间，用来显示和排序照片。</p>
+          <p>如果你导入的照片文件包含 GPS 信息，Pinko 可能会使用 Apple 系统地理服务把坐标转换为更容易理解的地点名称，例如国家、城市或地区。地点名称会用于 App 内展示和编辑。Pinko 不会通过设备定位权限主动获取你的实时位置。</p>
+          <p>你可以在照片详情中手动修改或清空日期、地点等展示信息。</p>
+        </section>
+
+        <section id="icloud">
+          <h2>5. iCloud 同步</h2>
+          <p>如你使用 iCloud 同步功能，Pinko 会通过 Apple CloudKit / iCloud 将照片、文件夹、标注、排序和相关同步状态保存在你自己的 iCloud 中，用于在同一 Apple ID 下的设备之间同步。</p>
+          <p>iCloud 同步不经过开发者自建服务器。Apple 会按照你的 Apple ID、iCloud 设置和 Apple 隐私政策处理相关数据。你可以在系统设置中管理 iCloud、Apple ID 和 Pinko 的 iCloud 使用权限。</p>
+          <p>同步可能受网络状态、iCloud 空间、系统设置和 Apple 服务状态影响。部分变更在同步完成前可能只保存在当前设备上。</p>
+        </section>
+
+        <section id="feedback">
+          <h2>6. 反馈与联系</h2>
+          <p>如果你通过邮件或小红书联系开发者，你主动提供的邮箱地址、账号信息、反馈内容、截图或诊断描述可能会被用于回复问题、定位故障和改进产品。</p>
+          <p>除非为了解决你的反馈或法律要求，我们不会把这些联系内容用于广告投放或出售给第三方。</p>
+        </section>
+
+        <section id="retention">
+          <h2>7. 数据保存与删除</h2>
+          <p>Pinko 的本地数据会保存在你的设备上，直到你在 App 内删除相关内容，或从设备上删除 App。</p>
+          <p>如果你删除 App，系统通常会移除 App 在本机保存的数据。若你使用 iCloud 同步，部分已同步数据可能仍保留在你的 iCloud 中，直到你在 App 内删除、通过系统 iCloud 设置管理，或按照 Apple 提供的方式移除相关 iCloud 数据。</p>
+          <p>当你在 Pinko 中删除照片、文件夹或标注时，App 会尝试删除本机对应数据；如该数据已参与 iCloud 同步，删除结果会在同步完成后反映到同一 Apple ID 下的其他设备。由于 Pinko 不提供开发者账号系统，开发者不能直接登录或查看你的本机数据，也不能绕过你的设备和 Apple ID 直接删除你 iCloud 私有数据中的内容。你可以通过联系方式请求删除反馈邮件等你主动发送给开发者的信息。</p>
+        </section>
+
+        <section id="sharing">
+          <h2>8. 第三方服务与数据共享</h2>
+          <p>Pinko v1.0 不接入第三方广告、第三方统计或跨 App 追踪 SDK。</p>
+          <p>为提供系统级功能，Pinko 会使用 Apple 提供的能力，例如照片选择器、相册写入、Apple 地理服务、iCloud / CloudKit、TestFlight 或 App Store 分发相关能力。由 Apple 自身收集和处理的数据，适用 Apple 的隐私政策和你的 Apple ID / 系统设置。</p>
+          <p>如果未来 Pinko 接入新的第三方服务，我们会在隐私政策中说明服务类型、数据用途和共享范围，并按需要更新 App Store 隐私信息。</p>
+        </section>
+
+        <section id="children">
+          <h2>9. 儿童隐私</h2>
+          <p>Pinko 不是专门面向儿童的 App，也不会主动要求用户提供年龄、姓名、联系方式等儿童个人信息。如果你认为儿童向开发者提供了个人信息，可以通过联系方式联系我们处理。</p>
+        </section>
+
+        <section id="updates">
+          <h2>10. 隐私政策更新</h2>
+          <p>我们可能会随着功能变化、法律要求或 App Store 要求更新本隐私政策。更新后会在本页面显示新的生效日期。若变更会显著影响你的权利或数据处理方式，我们会尽量通过 App 内入口或发布说明提醒你。</p>
+        </section>
+
+        <section id="contact">
+          <h2>11. 联系我们</h2>
+          <p>如果你对本隐私政策、数据处理或删除请求有疑问，可以通过以下方式联系：</p>
+          <div class="contact-box">
+            <span>邮箱：<a href="mailto:rulalar0703@gmail.com">rulalar0703@gmail.com</a></span>
+            <span>小红书：@小万</span>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <span>© 2026 Pinko. 保留所有权利。</span>
+      <span>隐私政策</span>
+    </div>
+  </footer>
+</body>
+</html>
